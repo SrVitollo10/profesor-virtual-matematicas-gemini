@@ -46,6 +46,11 @@ El objetivo principal es crear una aplicación sencilla pero funcional que combi
 
 ---
 
+## Screenshot
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54a0faf5-e7a8-461f-b6f8-9ba1cd6aabfb" />
+
+
 ## Estructura del proyecto
 
 ```text
@@ -75,4 +80,4 @@ profesor_virtual_matematicas/
 ├── requirements.txt
 └── README.md
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/475349fe-c95f-43d8-87e9-774d478e9e6e" />
+
