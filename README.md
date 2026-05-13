@@ -74,3 +74,5 @@ profesor_virtual_matematicas/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/475349fe-c95f-43d8-87e9-774d478e9e6e" />
