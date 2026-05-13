@@ -50,6 +50,7 @@ El objetivo principal es crear una aplicación sencilla pero funcional que combi
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54a0faf5-e7a8-461f-b6f8-9ba1cd6aabfb" />
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e2ba939-dbbb-49d5-abb7-df64d4c0df31" />
 
 ## Estructura del proyecto
 
